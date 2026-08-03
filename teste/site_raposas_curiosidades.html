@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo das Raposas - Curiosidades Surpreendentes</title>
+    
+    <style>
+        /* Variáveis de Cores: Tema Preto, Branco e Laranja */
+        :root {
+            --bg-principal: #121212;       /* Preto de fundo */
+            --bg-card: #1c1c1c;            /* Cinza escuro para os blocos */
+            --texto-claro: #ffffff;        /* Branco para títulos e destaques */
+            --texto-mutado: #b3b3b3;       /* Cinza claro para o corpo do texto */
+            --laranja-raposa: #ff6a00;     /* Laranja vibrante para decorações */
+            --laranja-hover: #e05d00;      /* Laranja mais escuro para efeitos hover */
+            --borda-sutil: #2a2a2a;        /* Borda discreta */
+        }
+
+        /* Configuração Geral e Imagem de Fundo em Loop */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg-principal);
+            /* Imagem de exemplo em loop (textura sutil). Substitua pelo link da sua imagem depois */
+            background-image: url(Imagens/background.jpg);
+            background-repeat: repeat; /* Faz a imagem ficar em looping/repetição */
+            background-attachment: fixed; /* Mantém o fundo fixo ao rolar a página */
+            color: var(--texto-mutado);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Cabeçalho Minimalista e Estilizado */
+        header {
+            background-color: #000000;
+            color: var(--texto-claro);
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 4px solid var(--laranja-raposa); /* Linha decorativa laranja */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header h1 span {
+            color: var(--laranja-raposa); /* Destaca a palavra em laranja */
+        }
+
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.1rem;
+            color: var(--texto-mutado);
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Estilo dos Cards de Postagem / Curiosidades */
+        .postagem {
+            background-color: var(--bg-card);
+            border: 1px solid var(--borda-sutil);
+            padding: 25px;
+            margin-bottom: 35px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        /* Efeito sutil ao passar o mouse nos blocos */
+        .postagem:hover {
+            transform: translateY(-5px);
+            border-color: var(--laranja-raposa);
+        }
+
+        /* Títulos das Curiosidades */
+        .postagem h2 {
+            color: var(--texto-claro);
+            font-size: 1.6rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-left: 4px solid var(--laranja-raposa); /* Detalhe laranja na lateral do título */
+            padding-left: 12px;
+        }
+
+        /* Imagens das Postagens */
+        .postagem img {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #333;
+        }
+
+        /* Texto das Curiosidades */
+        .postagem p {
+            line-height: 1.7;
+            font-size: 1.05rem;
+        }
+
+        /* Elementos Interativos: Botões */
+        .btn-interativo {
+            background-color: transparent;
+            color: var(--laranja-raposa);
+            border: 2px solid var(--laranja-raposa);
+            padding: 10px 20px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            display: inline-block;
+        }
+
+        .btn-interativo:hover {
+            background-color: var(--laranja-raposa);
+            color: var(--texto-claro);
+            box-shadow: 0 0 15px rgba(255, 106, 0, 0.4);
+        }
+
+        /* Widget Especial Interativo */
+        .widget-interativo {
+            background: linear-gradient(135deg, #1c1c1c 0%, #0a0a0a 100%);
+            border: 2px dashed var(--laranja-raposa);
+            text-align: center;
+        }
+
+        /* Rodapé do Site */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666666;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--borda-sutil);
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho com o novo tema -->
+    <header>
+        <h1>Mundo das <span>Raposas</span></h1>
+        <p>Descubra segredos fascinantes sobre um dos animais mais astutos da natureza.</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Curiosidade 1 -->
+        <div class="postagem">
+            <h2>1. Navegação Magnética Superior</h2>
+            <!-- Link de referência para você alterar depois -->
+            <img id="img-curiosidade-1" src="Imagens/imagem1defloresta.png" alt="Raposa caçando na neve">
+            <p>
+                As raposas têm uma habilidade biológica extraordinária: elas conseguem enxergar o campo magnético da Terra! Elas usam essa percepção como um "sensor de mira" para calcular a distância exata de uma presa escondida debaixo da neve ou da grama alta antes de darem o seu famoso salto vertical.
+            </p>
+            <button class="btn-interativo" onclick="mudarImagem('img-curiosidade-1', 'Imagens/imagem1deRaposa.avif')">Alternar Visualização da Foto</button>
+        </div>
+
+        <!-- Curiosidade 2 -->
+        <div class="postagem">
+            <h2>2. Criaturas Solitárias por Natureza</h2>
+            <img src="Imagens/photo-1498429089284-41f8cf3ffd39.avif" alt="Paisagem de montanhas e arvores.">
+            <p>
+                Diferente de seus parentes distantes, os lobos e cães de caça, as raposas não vivem em alcateias. Elas são animais majoritariamente solitários. Elas caçam sozinhos, dormem sozinhos e só se reúnem em pequenos grupos familiares (chamados de "leias") quando estão cuidando de seus filhotes.
+            </p>
+        </div>
+
+        <!-- Curiosidade 3 -->
+        <div class="postagem">
+            <h2>3. Super Adaptação ao Frio Extremo</h2>
+            <img src="Imagens/raposa-artica-caracteristicas.jpg" alt="Raposa do Ártico">
+            <p>
+                A raposa-do-ártico consegue sobreviver a temperaturas congelantes de até -50°C antes de começar a sentir frio de verdade. Sua pelagem densa não apenas muda de espessura, mas também muda de cor: fica totalmente branca no inverno para camuflagem na neve e marrom-acinzentada no verão.
+            </p>
+        </div>
+
+        <!-- Curiosidade 4 -->
+        <div class="postagem">
+            <h2>4. Um Repertório de Mais de 28 Sons</h2>
+            <img src="Imagens/raposa-vermelha-um-belo-animal-em-um-habitat-natural_804757-428.avif" alt="Raposa com boca aberta">
+            <p>
+                Se você já se perguntou o que a raposa diz, a resposta é complexa! Elas conseguem emitir cerca de 28 chamados e sons diferentes para se comunicar. O mais impressionante (e assustador) é o seu grito noturno, que se assemelha muito a um grito de socorro humano.
+            </p>
+        </div>
+
+        <!-- Bloco Interativo com Som Sintetizado e Fato Surpresa -->
+        <div class="postagem widget-interativo">
+            <h2>Área Interativa da Raposa</h2>
+            <p id="texto-surpresa">Clique nos botões abaixo para interagir com o site e descobrir segredos bônus!</p>
+            
+            <!-- Botão de Som Sintetizado via Código (Web Audio API) -->
+            <button class="btn-interativo" onclick="emitirSomRaposa()">Ouvir Som da Raposa (Sintetizado)</button>
+            
+            <!-- Botão de Revelar Fato Bônus -->
+            <button class="btn-interativo" onclick="revelarFatoBonus()">Revelar Fato Surpresa</button>
+        </div>
+
+    </div>
+
+    <!-- Scripts JavaScript para Interatividade -->
+    <script>
+        // Função para alternar a imagem de uma curiosidade (Variante de Imagem)
+        function mudarImagem(idElemento, novaUrl) {
+            const img = document.getElementById(idElemento);
+            // Guarda a imagem original se precisar voltar
+            const urlOriginal = 'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?q=80&w=800&auto=format&fit=crop';
+            
+            if (img.src === urlOriginal) {
+                img.src = novaUrl;
+            } else {
+                img.src = urlOriginal;
+            }
+        }
+
+        // Função para revelar um fato surpresa dinamicamente na página
+        function revelarFatoBonus() {
+            const painelTexto = document.getElementById('texto-surpresa');
+            const fatos = [
+                "🦊 FATO BÔNUS: As pupilas das raposas são verticais, muito parecidas com as dos gatos, o que as ajuda a enxergar perfeitamente no escuro!",
+                "🦊 FATO BÔNUS: Elas usam os próprios rabos felpudos como cobertor para se aquecerem durante tempestades de neve!",
+                "🦊 FATO BÔNUS: Uma raposa consegue correr a velocidades de até 50 km/h dependendo da espécie!"
+            ];
+            // Escolhe um fato aleatório do array
+            const fatoAleatorio = fatos[Math.floor(Math.random() * fatos.length)];
+            painelTexto.innerHTML = `<strong>${fatoAleatorio}</strong>`;
+        }
+
+        // Função avançada para emitir um som eletrônico que simula o 'clique/grito' agudo de uma raposa usando o próprio navegador
+        function emitirSomRaposa() {
+            try {
+                // Cria o contexto de áudio do navegador
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                const audioCtx = new AudioContext();
+                
+                // Configura o oscilador para fazer um som agudo rápido (yip)
+                const oscillator = audioCtx.createOscillator();
+                const gainNode = audioCtx.createGain();
+                
+                oscillator.type = 'triangle';
+                oscillator.frequency.setValueAtTime(600, audioCtx.currentTime); // Frequência inicial alta
+                oscillator.frequency.exponentialRampToValueAtTime(1200, audioCtx.currentTime + 0.15); // Sobe rápido
+                
+                gainNode.gain.setValueAtTime(0.3, audioCtx.currentTime);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.2); // Diminui o som sumindo
+                
+                oscillator.connect(gainNode);
+                gainNode.connect(audioCtx.destination);
+                
+                oscillator.start();
+                oscillator.stop(audioCtx.currentTime + 0.2);
+            } catch (e) {
+                alert("Seu navegador barrou o áudio ou não suporta. Clique novamente para tentar!");
+            }
+        }
+    </script>
+
+</body>
+</html>
